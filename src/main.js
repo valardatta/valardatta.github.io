@@ -94,8 +94,8 @@ $('#rak').append(...BUKU.map((b) => {
 /* ---------- Kontak ---------- */
 $('#salin').addEventListener('click', async (e) => {
   const b = e.currentTarget; let ok = true;
-  try { await navigator.clipboard.writeText('085121912157'); } catch { const i = document.createElement('input'); i.value = '085121912157'; document.body.append(i); i.select(); ok = document.execCommand('copy'); i.remove(); }
-  b.textContent = ok ? 'Nomornya sudah disalin' : '085121912157'; clearTimeout(b.t); b.t = setTimeout(() => { b.textContent = 'Salin nomornya'; }, 2400);
+  try { await navigator.clipboard.writeText('085162912157'); } catch { const i = document.createElement('input'); i.value = '085162912157'; document.body.append(i); i.select(); ok = document.execCommand('copy'); i.remove(); }
+  b.textContent = ok ? 'Nomornya sudah disalin' : '085162912157'; clearTimeout(b.t); b.t = setTimeout(() => { b.textContent = 'Salin nomornya'; }, 2400);
 });
 
 /* ---------- Alur Warungku ---------- */
