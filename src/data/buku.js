@@ -1,0 +1,22 @@
+// Titles and authors as printed on the spines in the shelf photo.
+export const BUKU = [
+  { title: 'Influence: Psikologi Persuasi', author: 'Robert B. Cialdini', about: 'Prinsip di balik persuasi, termasuk bab Kesatuan yang terbuka di foto halaman 433.' },
+  { title: 'Thinking, Fast and Slow', author: 'Daniel Kahneman', about: 'Dua cara berpikir, yang cepat dan yang lambat.' },
+  { title: 'Think and Grow Rich', author: 'Napoleon Hill', about: 'Kebiasaan orang yang berhasil secara finansial.' },
+  { title: 'The Psychology of Money', author: 'Morgan Housel', about: 'Perilaku manusia dalam mengelola uang.' },
+  { title: 'Building a StoryBrand', author: 'Donald Miller', about: 'Kerangka cerita untuk pesan pemasaran.' },
+  { title: 'How to Win Friends & Influence People in the Digital Age', author: 'Dale Carnegie & Associates', about: 'Cara membangun hubungan di era digital.' },
+  { title: 'Mindset', author: 'Carol S. Dweck', about: 'Pola pikir tetap dan pola pikir bertumbuh.' },
+  { title: 'Dao De Jing', author: 'Andri Wang', about: 'Terjemahan Indonesia dari naskah Makam Han Ma Wang Dui.' },
+  { title: 'The Business School', author: 'Robert T. Kiyosaki', about: 'Bisnis jaringan sebagai tempat belajar usaha.' },
+  { title: 'Sebuah Seni untuk Bersikap Bodo Amat', author: 'Mark Manson', about: 'Memilih hal yang memang pantas dipedulikan.' },
+  { title: 'Marketing Plan! dalam Bisnis', author: 'Fl. Titik Wijayanti', about: 'Penyusunan rencana pemasaran.' },
+  { title: 'Purple Cow', author: 'Seth Godin', about: 'Produk yang cukup berbeda untuk dibicarakan orang.' },
+  { title: 'On Leadership', author: 'Jo Owen', about: 'Kepemimpinan.' },
+  { title: 'David and Goliath', author: 'Malcolm Gladwell', about: 'Cara pihak yang lemah mengalahkan yang kuat.' },
+  { title: 'The Leader in You!', author: 'Berny Gomulya', about: 'Kepemimpinan.' },
+  { title: 'Ikigai', author: 'Astuti & Dian Novandra', about: 'Tujuan hidup dan pekerjaan yang dijalani.' },
+  { title: 'Rahasia Sukses Personal Branding', author: 'Finaang', about: 'Personal branding untuk pemula.' },
+  { title: 'Panduan Copywriting', author: 'Noura', about: 'Dasar menulis copy.' },
+  { title: 'Panduan Lancar Public Speaking untuk Pemula', author: 'Noura', about: 'Dasar berbicara di depan umum.' },
+];
